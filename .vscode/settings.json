@@ -1,0 +1,9 @@
+{
+    "python.defaultInterpreterPath": "/Users/saqlainmomin/miniconda/envs/usain_bot/bin/python",
+    "python.analysis.extraPaths": [
+        "/Users/saqlainmomin/miniconda/envs/usain_bot/lib/python3.10/site-packages"
+    ],
+    "python.analysis.autoImportCompletions": true,
+    "python.analysis.typeCheckingMode": "basic"
+}
+

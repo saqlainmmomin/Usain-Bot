@@ -1,0 +1,15 @@
+{
+    "venvPath": "/Users/saqlainmomin/miniconda/envs",
+    "venv": "usain_bot",
+    "executionEnvironments": [
+        {
+            "root": ".",
+            "pythonVersion": "3.10",
+            "pythonPlatform": "Darwin",
+            "extraPaths": [
+                "/Users/saqlainmomin/miniconda/envs/usain_bot/lib/python3.10/site-packages"
+            ]
+        }
+    ]
+}
+
