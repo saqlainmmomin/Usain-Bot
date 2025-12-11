@@ -4,6 +4,6 @@
         "/Users/saqlainmomin/miniconda/envs/usain_bot/lib/python3.10/site-packages"
     ],
     "python.analysis.autoImportCompletions": true,
-    "python.analysis.typeCheckingMode": "basic"
+    "python.analysis.typeCheckingMode": "off"
 }
 

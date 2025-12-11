@@ -1,6 +1,7 @@
 {
     "venvPath": "/Users/saqlainmomin/miniconda/envs",
     "venv": "usain_bot",
+    "typeCheckingMode": "off",
     "executionEnvironments": [
         {
             "root": ".",
